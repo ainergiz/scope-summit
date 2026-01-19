@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ws-0001",
+    "title": "IQVIA Technologies Innovation Day",
+    "description": "Clinical trial sponsors are invited to connect with IQVIA experts and industry peers for afternoon discussions, live demos, and networking featuring industry panels, use cases, roundtables, and a reception.",
+    "date": "2026-02-02",
+    "startTime": "12:00",
+    "endTime": "16:00",
+    "organizer": "IQVIA Technologies",
+    "instructors": [
+      "Zee Zee Gueddar"
+    ],
+    "registrationUrl": "https://www.events.iqvia.com/event/e34c2f3d-b9cc-4fba-b2de-a810c1f6c9d9/regProcessStep1"
+  },
+  {
+    "id": "ws-0002",
+    "title": "MaxisAI—INSPIRE Agentic AI Summit",
+    "description": "Exclusive event for senior leaders covering real-world insights from Leaders in the field & real-world applications of Agentic AI.",
+    "date": "2026-02-02",
+    "startTime": "09:00",
+    "endTime": "15:25",
+    "organizer": "MaxisIT",
+    "instructors": [
+      "Anastasia Christianson",
+      "Moulik Shah"
+    ],
+    "registrationUrl": "https://www.maxisit.com/workshop/inspire-agentic-ai-summit-scope-2026/"
+  },
+  {
+    "id": "ws-0003",
+    "title": "WCG Data and AI Roundtable",
+    "description": "Collaborative discussion exploring how industry leaders are using data and AI to optimize protocol design, improve feasibility.",
+    "date": "2026-02-02",
+    "startTime": "13:00",
+    "endTime": "15:30",
+    "organizer": "WCG",
+    "instructors": [
+      "Mette Anderson"
+    ],
+    "registrationUrl": "https://events.wcgclinical.com/scope26-user-group/register"
+  },
+  {
+    "id": "ws-0004",
+    "title": "PA Consulting Workshop: Enhancing the Efficiency of Pipeline Delivery",
+    "description": "Interactive peer discussions on latest advancements and clinical operations strategies. Disruptive Scenarios and Strategic Responses.",
+    "date": "2026-02-02",
+    "startTime": "13:00",
+    "endTime": "15:30",
+    "organizer": "PA Consulting",
+    "registrationUrl": "https://www2.paconsulting.com/workshop-at-SCOPE-2026-register.html"
+  },
+  {
+    "id": "ws-0005",
+    "title": "Modernizing Informed Consent Workshop",
+    "description": "Interactive workshop explores the evolving landscape of consent in the digital age including automation and AI tools.",
+    "date": "2026-02-02",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "instructors": [
+      "Representatives from AstraZeneca",
+      "Exelixis",
+      "EFGCP",
+      "Clinical Transformation Partners"
+    ]
+  }
+]

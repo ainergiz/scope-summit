@@ -1,0 +1,110 @@
+[
+  {
+    "id": "porg-0001",
+    "name": "ACRO",
+    "website": "https://acrohealth.org",
+    "description": "Represents clinical research and technology organizations providing specialized services for drug/biologic/device development"
+  },
+  {
+    "id": "porg-0002",
+    "name": "BioFlorida",
+    "website": "https://bioflorida.com",
+    "description": "Premier source supporting Florida's life sciences industry across BioPharma, MedTech, Digital Health sectors"
+  },
+  {
+    "id": "porg-0003",
+    "name": "Biospecimen Management Consortium",
+    "website": "https://biospecimen-consortium.org",
+    "description": "Non-profit driving sample excellence in clinical research, established June 2024"
+  },
+  {
+    "id": "porg-0004",
+    "name": "CISCRP",
+    "website": "https://ciscrp.org",
+    "description": "Independent nonprofit offering patient engagement, clinical research education, and trial participation support"
+  },
+  {
+    "id": "porg-0005",
+    "name": "ClinEco",
+    "website": "https://clineco.io",
+    "description": "Web-based platform connecting decentralized/hybrid/conventional clinical trial stakeholders"
+  },
+  {
+    "id": "porg-0006",
+    "name": "Dravet Syndrome Foundation Spain",
+    "website": "https://dravetfoundation.eu",
+    "description": "Non-profit advancing understanding and treatment options for rare severe epilepsy"
+  },
+  {
+    "id": "porg-0007",
+    "name": "FOXG1 Research Foundation",
+    "website": "https://foxg1research.org",
+    "description": "Parent-led rare disease organization driving research for FOXG1 syndrome treatments"
+  },
+  {
+    "id": "porg-0008",
+    "name": "Sustainable Healthcare Coalition",
+    "website": "https://shcoalition.org",
+    "description": "Partnership accelerating sustainable healthcare across public/private sectors with environmental focus"
+  },
+  {
+    "id": "porg-0009",
+    "name": "Cure SMA",
+    "website": "https://curesma.org",
+    "description": "Funds research and provides family support for spinal muscular atrophy"
+  },
+  {
+    "id": "porg-0010",
+    "name": "DiMe",
+    "website": "https://dimesociety.org",
+    "description": "Global nonprofit advancing ethical digital medicine use in healthcare"
+  },
+  {
+    "id": "porg-0011",
+    "name": "DTRA",
+    "website": "https://dtra.org",
+    "description": "Enables stakeholder collaboration to accelerate patient-focused decentralized clinical trials"
+  },
+  {
+    "id": "porg-0012",
+    "name": "ISPEP",
+    "website": "https://ispephub.org",
+    "description": "International society connecting Patient Engagement Professionals in clinical research"
+  },
+  {
+    "id": "porg-0013",
+    "name": "Kits4Life/MedSurplus Alliance",
+    "website": "https://medsurplusalliance.org",
+    "description": "Award-winning program repurposing clinical trial supplies for global healthcare equity"
+  },
+  {
+    "id": "porg-0014",
+    "name": "The Leukemia & Lymphoma Society",
+    "website": "https://lls.org",
+    "description": "Largest nonprofit fighting blood cancers through research funding and patient support"
+  },
+  {
+    "id": "porg-0015",
+    "name": "Pistoia Alliance",
+    "website": "https://pistoiaalliance.org",
+    "description": "Global not-for-profit promoting pre-competitive collaboration in life sciences R&D"
+  },
+  {
+    "id": "porg-0016",
+    "name": "SCRS",
+    "website": "https://myscrs.org",
+    "description": "Premier advocacy organization representing 12,000+ global clinical research sites"
+  },
+  {
+    "id": "porg-0017",
+    "name": "SGM Alliance",
+    "website": "https://sgmalliance.org",
+    "description": "Nonprofit advocating inclusive Sexual and Gender Minority participation in clinical trials"
+  },
+  {
+    "id": "porg-0018",
+    "name": "TransCelerate BioPharma",
+    "website": "https://transceleratebiopharmainc.com",
+    "description": "Collaborative R&D consortium offering operational solutions accelerating research to healthcare"
+  }
+]

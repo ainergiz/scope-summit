@@ -1,0 +1,76 @@
+[
+  {
+    "id": "it-0001",
+    "title": "Innovation Theater Presentation",
+    "company": "Quipment",
+    "date": "2026-02-03",
+    "startTime": "10:15",
+    "endTime": "10:30"
+  },
+  {
+    "id": "it-0002",
+    "title": "Innovation Theater Presentation",
+    "company": "Univo IRB",
+    "date": "2026-02-03",
+    "startTime": "10:30",
+    "endTime": "10:45"
+  },
+  {
+    "id": "it-0003",
+    "title": "Innovation Theater Presentation",
+    "company": "SDC Statistics",
+    "date": "2026-02-03",
+    "startTime": "10:45",
+    "endTime": "11:00"
+  },
+  {
+    "id": "it-0004",
+    "title": "Innovation Theater Presentation",
+    "company": "Castor",
+    "speakerName": "Derk Arts",
+    "speakerTitle": "Founder & CEO",
+    "date": "2026-02-03",
+    "startTime": "15:30",
+    "endTime": "15:45"
+  },
+  {
+    "id": "it-0005",
+    "title": "Innovation Theater Presentation",
+    "company": "InnovoCommerce",
+    "date": "2026-02-03",
+    "startTime": "15:45",
+    "endTime": "16:00"
+  },
+  {
+    "id": "it-0006",
+    "title": "AI Shaping our Approach to Study Database Development",
+    "company": "Crucial Data Solutions",
+    "date": "2026-02-03",
+    "startTime": "17:30",
+    "endTime": "17:45"
+  },
+  {
+    "id": "it-0007",
+    "title": "Innovation Theater Presentation",
+    "company": "ConcertAI",
+    "date": "2026-02-03",
+    "startTime": "17:45",
+    "endTime": "18:00"
+  },
+  {
+    "id": "it-0008",
+    "title": "Innovation Theater Presentation",
+    "company": "Veeva",
+    "date": "2026-02-04",
+    "startTime": "10:15",
+    "endTime": "10:30"
+  },
+  {
+    "id": "it-0009",
+    "title": "Unified Clinical Intelligence",
+    "company": "MedPoint Digital Inc",
+    "date": "2026-02-04",
+    "startTime": "10:30",
+    "endTime": "10:45"
+  }
+]

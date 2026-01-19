@@ -1,0 +1,203 @@
+[
+  {
+    "id": "award-0001",
+    "company": "Grove AI",
+    "projectTitle": "Personalizing Participant Recruitment & Engagement at Scale with AI",
+    "year": 2025,
+    "awardType": "Participant Engagement Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0002",
+    "company": "AstraZeneca & Walgreens",
+    "projectTitle": "Community engagement partnership",
+    "year": 2025,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0003",
+    "company": "Ichor Research and Loretto",
+    "projectTitle": "Long-term care clinical trial model",
+    "year": 2025,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0004",
+    "company": "Mural Health",
+    "projectTitle": "Tax barrier removal initiative",
+    "year": 2025,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0005",
+    "company": "Pathway",
+    "projectTitle": "Pediatric oncology matching platform",
+    "year": 2025,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0006",
+    "company": "SGM Alliance",
+    "projectTitle": "Sexual and gender minority population engagement",
+    "year": 2025,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0007",
+    "company": "PatientWing",
+    "year": 2024,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0008",
+    "company": "Acclinate",
+    "year": 2024,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0009",
+    "company": "IMA Clinical Research",
+    "year": 2024,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0010",
+    "company": "CISCRP",
+    "year": 2024,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0011",
+    "company": "Oliver Patch Project",
+    "year": 2024,
+    "awardType": "Participant Engagement Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0012",
+    "company": "Merck",
+    "projectTitle": "Back to Virtual Reality: Getting Real about Patient Engagement!",
+    "year": 2022,
+    "awardType": "Participant Engagement Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0013",
+    "company": "Medidata",
+    "projectTitle": "Patient Centricity by Design",
+    "year": 2021,
+    "awardType": "Participant Engagement Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0014",
+    "company": "TrialScout",
+    "projectTitle": "#FindtheFive campaign",
+    "year": 2020,
+    "awardType": "Participant Engagement Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0015",
+    "company": "CISCRP",
+    "projectTitle": "The Journey to Better Health Campaign",
+    "year": 2019,
+    "awardType": "Participant Engagement Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0016",
+    "company": "Clara Health",
+    "projectTitle": "Breakthrough Crew: Demystifying Clinical Trials Alongside Patient Advocates",
+    "year": 2018,
+    "awardType": "Participant Engagement Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0017",
+    "company": "West Clinical Research and Stitch",
+    "projectTitle": "Less Admin, More Enrolled Participants: Our New Communication Approach",
+    "year": 2025,
+    "awardType": "Site Innovation Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0018",
+    "company": "Velocity Clinical Research",
+    "projectTitle": "Velocity VISION: Improving Clinical Trial Accessibility for Participants",
+    "year": 2025,
+    "awardType": "Site Innovation Award",
+    "placement": "Runner-Up"
+  },
+  {
+    "id": "award-0019",
+    "company": "Triad Clinical Trials",
+    "projectTitle": "AI pre-screening for enrollment",
+    "year": 2025,
+    "awardType": "Site Innovation Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0020",
+    "company": "Cedar Health Research",
+    "projectTitle": "Diversity through AI and community engagement",
+    "year": 2025,
+    "awardType": "Site Innovation Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0021",
+    "company": "WCG Site Network",
+    "projectTitle": "Customized support",
+    "year": 2025,
+    "awardType": "Site Innovation Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0022",
+    "company": "Medidata Solutions",
+    "projectTitle": "Simplifying data entry for sites",
+    "year": 2024,
+    "awardType": "Site Innovation Award",
+    "placement": "Winner"
+  },
+  {
+    "id": "award-0023",
+    "company": "CRIO and West Clinical Research",
+    "projectTitle": "Automated medical records retrieval to reduce site burden",
+    "year": 2024,
+    "awardType": "Site Innovation Award",
+    "placement": "Runner-Up"
+  },
+  {
+    "id": "award-0024",
+    "company": "Gilead Sciences",
+    "projectTitle": "Site Insights & Feasibility Intelligence",
+    "year": 2024,
+    "awardType": "Site Innovation Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0025",
+    "company": "UC San Diego Stroke Center with ClinOne",
+    "year": 2024,
+    "awardType": "Site Innovation Award",
+    "placement": "Finalist"
+  },
+  {
+    "id": "award-0026",
+    "company": "Atlas Clinical Research & Greenlight Process Team",
+    "year": 2024,
+    "awardType": "Site Innovation Award",
+    "placement": "Finalist"
+  }
+]

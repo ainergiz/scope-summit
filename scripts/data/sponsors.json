@@ -1,0 +1,408 @@
+[
+  {
+    "id": "spon-0001",
+    "company": "Advarra",
+    "website": "https://www.advarra.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/advarra_no_tag.jpg?sfvrsn=2bf263a4_5",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0002",
+    "company": "Care Access",
+    "website": "http://www.careaccess.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/care_access.jpg?sfvrsn=6d1cea7f_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0003",
+    "company": "Medidata",
+    "website": "https://www.medidata.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/medidata_new.jpg?sfvrsn=cf17339d_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0004",
+    "company": "H1",
+    "website": "https://h1.co/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/h1_new.jpg?sfvrsn=52e4c888_3",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0005",
+    "company": "Veeva",
+    "website": "http://www.veeva.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/veeva.jpg?sfvrsn=65ef8cd2_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0006",
+    "company": "Science 37",
+    "website": "http://www.science37.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/science_37.jpg?sfvrsn=b395e793_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0007",
+    "company": "Clariness",
+    "website": "https://clariness.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clariness.jpg?sfvrsn=6bed8eb7_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0008",
+    "company": "Clinical Ink NoTagline",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0009",
+    "company": "Edetek LifeSciences",
+    "website": "https://edetek.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/edetek_lifesciences.jpg?sfvrsn=571a5016_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0010",
+    "company": "Elligo Health",
+    "website": "http://www.elligohealthresearch.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/elligo_health.jpg?sfvrsn=4cf6ac74_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0011",
+    "company": "Eurofins 2021",
+    "website": "https://www.eurofins.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/eurofins_2021.jpg?sfvrsn=20c78d7d_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0012",
+    "company": "ICON-Corp",
+    "website": "https://www.iconplc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/icon-corp.jpg?sfvrsn=23721a47_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0013",
+    "company": "IgniteData",
+    "website": "https://ignitedata.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/ignitedata.jpg?sfvrsn=7385fb8c_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0014",
+    "company": "Langland",
+    "website": "https://www.publicislangland.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/langland_new.jpg?sfvrsn=e36b7baa_10",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0015",
+    "company": "medable-",
+    "website": "https://www.medable.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/medable-logo.jpg?sfvrsn=245c20e_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0016",
+    "company": "MDgroup",
+    "website": "https://mdgroup.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/mdgroup.jpg?sfvrsn=6362d4af_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0017",
+    "company": "MRN Medical Research Network tagline",
+    "website": "http://themrn.io",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/mrn_medical_research_network_tagline.jpg?sfvrsn=162bb70d_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0018",
+    "company": "Nurocor dcd",
+    "website": "https://nurocor.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/nurocor_dcd.jpg?sfvrsn=5df3f605_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0019",
+    "company": "Precision for Medicine",
+    "website": "http://www.precisionformedicine.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/precision_for_medicine_new.jpg?sfvrsn=7f6909e8_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0020",
+    "company": "PremierResearch",
+    "website": "https://premier-research.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/premierresearch.jpg?sfvrsn=854fcca8_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0021",
+    "company": "Research Grid",
+    "website": "https://www.rgrid.tech",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/research-grid.jpg?sfvrsn=7f5ef8f7_1",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0022",
+    "company": "saama",
+    "website": "https://www.saama.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/saama_new.jpg?sfvrsn=741aa301_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0023",
+    "company": "SAS",
+    "website": "https://www.sas.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/sas_new.jpg?sfvrsn=593ec189_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0024",
+    "company": "Signant Health",
+    "website": "https://www.signanthealth.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/signant-health.jpg?sfvrsn=b086bf84_3",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0025",
+    "company": "SLOPE stacked",
+    "website": "https://www.slopeclinical.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/slope_stacked.jpg?sfvrsn=334b8d7e_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0026",
+    "company": "StrategikonPharma",
+    "website": "https://strategikonpharma.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/strategikonpharma_new.jpg?sfvrsn=8e20051_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0027",
+    "company": "Syneos-Health",
+    "website": "http://www.syneoshealth.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/syneos-health.jpg?sfvrsn=ab4afef8_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0028",
+    "company": "Teckro",
+    "website": "https://teckro.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/teckro.jpg?sfvrsn=a69d0a15_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0029",
+    "company": "TriNetX",
+    "website": "https://trinetx.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/trinetx.jpg?sfvrsn=29fbea7_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0030",
+    "company": "Triumph Research Intelligence",
+    "website": "http://www.tritrials.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/triumph_research_intelligence.jpg?sfvrsn=5e0a30f6_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0031",
+    "company": "UBC",
+    "website": "http://www.ubc.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/ubc_new.jpg?sfvrsn=7b9dafc8_3",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0032",
+    "company": "wepclinical",
+    "website": "http://www.wepclinical.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/with_every_patient.jpg?sfvrsn=7920add3_1",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0033",
+    "company": "Astrix no-tagline",
+    "website": "https://www.astrixinc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/astrix_no-tagline.jpg?sfvrsn=8508c171_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0034",
+    "company": "Barrington James",
+    "website": "http://www.barringtonjames.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/barrington_james.png?sfvrsn=fce4d315_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0035",
+    "company": "Castor",
+    "website": "https://www.castoredc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/castor.jpg?sfvrsn=e86ca67_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0036",
+    "company": "Catalyst Flex",
+    "website": "https://catalystcr.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/catalyst_flex.jpg?sfvrsn=f19de549_1",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0037",
+    "company": "CISCRP",
+    "website": "https://www.ciscrp.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/ciscrp.png?sfvrsn=2aae1251_0",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0038",
+    "company": "Clinilabs",
+    "website": "https://clinilabs.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinilabs.jpg?sfvrsn=d9029cf2_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0039",
+    "company": "CTM",
+    "website": "http://www.clinicaltrialmedia.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/ctm.jpg?sfvrsn=1618c47b_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0040",
+    "company": "Delfa",
+    "website": "https://www.delfa.ai/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/delfa.jpg?sfvrsn=5fc16b68_1",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0041",
+    "company": "Dr Vince Clinical Reasearch",
+    "website": "https://drvince.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/dr_vince_clinical_reasearch.jpg?sfvrsn=6e93f3b4_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0042",
+    "company": "Eliassen Group-LLC",
+    "website": "https://www.eliassen.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/eliassen_group-llc.jpg?sfvrsn=d5b80e4c_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0043",
+    "company": "InnovoCommerce",
+    "website": "http://www.innovocommerce.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/innovocommerce.jpg?sfvrsn=470c3f18_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0044",
+    "company": "Inspire",
+    "website": "https://www.inspire.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/inspire.jpg?sfvrsn=e5547f70_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0045",
+    "company": "Lightship",
+    "website": "https://www.lightship.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/lightship.jpg?sfvrsn=b18e42e6_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0046",
+    "company": "MedPoint-Digital",
+    "website": "https://medpt.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/medpoint-digital.jpg?sfvrsn=365d04ec_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0047",
+    "company": "Orbis Clinical",
+    "website": "https://www.orbisclinical.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/orbis-clinical.jpg?sfvrsn=37205fea_3",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0048",
+    "company": "PA-Consulting-Technology-Innovation",
+    "website": "https://www.paconsulting.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/pa-consulting-technology-innovation.jpg?sfvrsn=3e70a153_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0049",
+    "company": "Paradigm",
+    "website": "https://www.paradigm.inc/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/paradigm-logo.jpg?sfvrsn=408c22f8_1",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0050",
+    "company": "Quest-Diagnostics",
+    "website": "https://www.questdiagnostics.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/quest-diagnostics.jpg?sfvrsn=5e9c504_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0051",
+    "company": "ScienceMedia Tagline",
+    "website": "https://www.sciencemedia.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/sciencemedia_tagline_new.jpg?sfvrsn=f514695a_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0052",
+    "company": "SGS",
+    "website": "https://www.sgs.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/sgs.jpg?sfvrsn=e48dcae_2",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0053",
+    "company": "SpauldingClinical",
+    "website": "https://www.spauldingclinical.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/spauldingclinical.jpg?sfvrsn=8e3514f3_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0054",
+    "company": "Tempus",
+    "website": "https://www.tempus.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/tempus.jpg?sfvrsn=7e79d2f2_4",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0055",
+    "company": "Viedoc",
+    "website": "https://www.viedoc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/viedoc.tmb-110image.jpg?Culture=en&sfvrsn=46a45c3b_2",
+    "tier": "Corporate"
+  },
+  {
+    "id": "spon-0056",
+    "company": "Woodley Trial Solutions",
+    "website": "https://woodleytrialsolutions.com/solutions",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/woodley_trial_solutions.jpg?sfvrsn=5c74ad4a_2",
+    "tier": "Corporate"
+  },
+  {
+    "id": "spon-0057",
+    "company": "Twitter",
+    "website": "https://x.com/SCOPE_365",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/social/twitter-gray.png?sfvrsn=bac909e7_7",
+    "tier": "Signature"
+  },
+  {
+    "id": "spon-0058",
+    "company": "CLINECO Commons Connect",
+    "website": "https://clineco.io/meetups",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/home/25/clineco-commons-rc-asset.png?sfvrsn=81be1d46_2",
+    "tier": "Signature"
+  }
+]

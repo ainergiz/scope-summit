@@ -1,0 +1,172 @@
+[
+  {
+    "id": "patient-centric-trial-design",
+    "name": "Patient-Centric Trial Design",
+    "description": "Track code: PCCT263514",
+    "sessionCount": 73
+  },
+  {
+    "id": "site-selection-feasibility",
+    "name": "Site Selection & Feasibility",
+    "description": "Track code: SSG263501",
+    "url": "https://www.scopesummit.com/Site-Selection",
+    "sessionCount": 69
+  },
+  {
+    "id": "patient-recruitment-retention",
+    "name": "Patient Recruitment & Retention",
+    "description": "Track code: RCT263502",
+    "url": "https://www.scopesummit.com/Patient-Recruitment",
+    "sessionCount": 71
+  },
+  {
+    "id": "site-engagement-operations",
+    "name": "Site Engagement & Operations",
+    "description": "Track code: SSU263512",
+    "url": "https://www.scopesummit.com/Site-Engagement",
+    "sessionCount": 69
+  },
+  {
+    "id": "forecasting-budgeting",
+    "name": "Forecasting & Budgeting",
+    "description": "Track code: CTF263503",
+    "url": "https://www.scopesummit.com/Forecasting-Budgeting",
+    "sessionCount": 66
+  },
+  {
+    "id": "outsourcing-strategy",
+    "name": "Outsourcing Strategy",
+    "description": "Track code: OUT263504",
+    "url": "https://www.scopesummit.com/Outsourcing-Strategy",
+    "sessionCount": 67
+  },
+  {
+    "id": "small-biopharma-strategies",
+    "name": "Small Biopharma Strategies",
+    "description": "Track code: LCO263513",
+    "url": "https://www.scopesummit.com/lean-ops",
+    "sessionCount": 71
+  },
+  {
+    "id": "clinical-data-edc",
+    "name": "Clinical Data & EDC",
+    "description": "Track code: EDC263506",
+    "url": "https://www.scopesummit.com/Data",
+    "sessionCount": 71
+  },
+  {
+    "id": "clinical-trial-delivery",
+    "name": "Clinical Trial Delivery",
+    "description": "Track code: CDM263507",
+    "url": "https://www.scopesummit.com/Clinical-Trial-Delivery",
+    "sessionCount": 75
+  },
+  {
+    "id": "sensors-wearables-digital-biomarkers",
+    "name": "Sensors, Wearables & Digital Biomarkers",
+    "description": "Track code: WEAR263508",
+    "url": "https://www.scopesummit.com/Sensors-Wearables-Biomarkers",
+    "sessionCount": 70
+  },
+  {
+    "id": "real-world-data-evidence",
+    "name": "Real World Data & Evidence",
+    "description": "Track code: PH4263509",
+    "url": "https://www.scopesummit.com/Real-World-Data",
+    "sessionCount": 78
+  },
+  {
+    "id": "ai-in-clinical-trials",
+    "name": "AI in Clinical Trials",
+    "description": "Track code: CAI263516",
+    "url": "https://www.scopesummit.com/AI-Clinical-Trials",
+    "sessionCount": 74
+  },
+  {
+    "id": "quality-risk-based-monitoring",
+    "name": "Quality & Risk-Based Monitoring",
+    "description": "Track code: CRM263511",
+    "url": "https://www.scopesummit.com/QbD-Risk",
+    "sessionCount": 75
+  },
+  {
+    "id": "safety-pharmacovigilance",
+    "name": "Safety & Pharmacovigilance",
+    "description": "Track code: PHV263517",
+    "url": "https://www.scopesummit.com/Safety-Pharmacovigilance",
+    "sessionCount": 74
+  },
+  {
+    "id": "clinical-biomarker-strategy",
+    "name": "Clinical Biomarker Strategy",
+    "description": "Track code: CLB263510",
+    "url": "https://www.scopesummit.com/Clinical-Biomarker-Strategy",
+    "sessionCount": 68
+  },
+  {
+    "id": "clinical-supply-management",
+    "name": "Clinical Supply Management",
+    "description": "Track code: CSP263505",
+    "url": "https://www.scopesummit.com/Clinical-Supply-Management",
+    "sessionCount": 69
+  },
+  {
+    "id": "clinical-market-access",
+    "name": "Clinical Market Access",
+    "description": "Track code: MKA263518",
+    "url": "https://www.scopesummit.com/Clinical-Market-Access",
+    "sessionCount": 71
+  },
+  {
+    "id": "investor-conference-partnering",
+    "name": "Investor Conference & Partnering",
+    "description": "Track code: VIP263515",
+    "url": "https://www.scopesummit.com/partnering",
+    "sessionCount": 0
+  },
+  {
+    "id": "therapeutic-area-spotlights-cns",
+    "name": "Therapeutic Area Spotlights - CNS",
+    "description": "Track code: TAS263519",
+    "sessionCount": 0
+  },
+  {
+    "id": "therapeutic-area-spotlights-obesity",
+    "name": "Therapeutic Area Spotlights - Obesity",
+    "description": "Track code: TAS263520",
+    "sessionCount": 7
+  },
+  {
+    "id": "therapeutic-area-spotlights-oncology",
+    "name": "Therapeutic Area Spotlights - Oncology",
+    "description": "Track code: TAS263521",
+    "sessionCount": 12
+  },
+  {
+    "id": "therapeutic-area-spotlights-cell-gene",
+    "name": "Therapeutic Area Spotlights - Cell & Gene",
+    "description": "Track code: TAS263522",
+    "sessionCount": 0
+  },
+  {
+    "id": "workshops",
+    "name": "Pre-Conference Workshops",
+    "description": "User groups and workshops held on Monday Feb 2",
+    "url": "https://www.scopesummit.com/programme",
+    "sessionCount": 0
+  },
+  {
+    "id": "training-seminars",
+    "name": "Training Seminars",
+    "description": "Professional development and training sessions",
+    "url": "https://www.scopesummit.com/programme",
+    "sessionCount": 0
+  },
+  {
+    "id": "plenary-keynotes",
+    "name": "Plenary & Keynotes",
+    "description": "Main stage keynote sessions and panels",
+    "url": "https://www.scopesummit.com/programme",
+    "sessionCount": 0
+  }
+]

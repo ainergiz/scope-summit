@@ -1,0 +1,268 @@
+[
+  {
+    "id": "mp-0001",
+    "name": "ClinicalResearchNews",
+    "website": "http://www.clinicalinformaticsnews.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/clinicalresearchnews.png?sfvrsn=b0e9a7e5_0",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0002",
+    "name": "ACT-applied-clinical-trials",
+    "website": "https://www.appliedclinicaltrialsonline.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/act-applied-clinical-trials.jpg?sfvrsn=64da0b5e_0",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0003",
+    "name": "Clinical Leader",
+    "website": "https://www.clinicalleader.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinicalleader.png?sfvrsn=7ac28432_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0004",
+    "name": "Clinical Trial Vanguard Logo",
+    "website": "https://www.clinicaltrialvanguard.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/clinical-trial-vanguard-logo185b2528-32cd-4942-a77e-1e28bacc40ae.png?sfvrsn=37501964_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0005",
+    "name": "GeneticEngineeringNews NEW",
+    "website": "http://www.genengnews.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/geneticengineeringnews_new.jpg?sfvrsn=db84659e_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0006",
+    "name": "Pharma Times News",
+    "website": "https://pharmatimes.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/pharma-times-logo.png?sfvrsn=ece70a0e_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0007",
+    "name": "American Laboratory",
+    "website": "https://www.americanlaboratory.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/american_laboratory.png?sfvrsn=ae0d7f5_0",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0008",
+    "name": "AmericanPharmaceuticalReview",
+    "website": "https://www.americanpharmaceuticalreview.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/americanpharmaceuticalreview.jpg?sfvrsn=7413b68d_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0009",
+    "name": "CGTR logo",
+    "website": "https://www.cellgenetherapyreview.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/cgtr.png?sfvrsn=531cc4a_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0010",
+    "name": "Clinical Supply Leader Logo",
+    "website": "https://www.clinicalsupplyleader.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical-supply-leader-logo.png?sfvrsn=cc1ccf8c_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0011",
+    "name": "Clinical Tech Leader Logo",
+    "website": "https://www.clinicaltechleader.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical-tech-leader-logo.png?sfvrsn=66ac67fc_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0012",
+    "name": "ddn",
+    "website": "https://www.drugdiscoverynews.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/ddn.jpg?sfvrsn=6908eeb1_6",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0013",
+    "name": "european biopharmaceutical review logo",
+    "website": "https://www.samedanltd.com/european-biopharmaceutical-review/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/european-biopharmaceutical-review-logo.jpg?sfvrsn=95dd7699_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0014",
+    "name": "ipt onlinelogo",
+    "website": "https://www.iptonline.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/iptonline-logo.jpg?sfvrsn=1956ce94_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0015",
+    "name": "Pharmaceutical-Outsourcing",
+    "website": "https://www.pharmoutsourcing.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/pharmaceutical-outsourcing.jpg?sfvrsn=36645e77_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0016",
+    "name": "Biocompare",
+    "website": "http://www.biocompare.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/biocompare.jpg?sfvrsn=828e5f3e_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0017",
+    "name": "Bio-IT World",
+    "website": "http://www.bio-itworld.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/bio_it_world.jpg?sfvrsn=b497b7e3_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0018",
+    "name": "Conference Alerts Logo",
+    "website": "https://conferencealerts.co.in/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/conference-alerts-logo.png?sfvrsn=33e2c124_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0019",
+    "name": "Barnett International",
+    "website": "http://www.barnettinternational.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/barn_logo.jpg?sfvrsn=f4e2494e_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0020",
+    "name": "ACRO-Anniversary",
+    "website": "https://www.acrohealth.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/acro-anniversary.jpg?sfvrsn=8750790a_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0021",
+    "name": "Biospecimen Consortium Logo",
+    "website": "https://www.biospecimen-consortium.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/biospecimen-consortium-logo.png?sfvrsn=1ca75e67_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0022",
+    "name": "CISCRP",
+    "website": "https://www.ciscrp.org/",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/agenda/23/ciscrp_logo.jpg?sfvrsn=2c056d45_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0023",
+    "name": "clineco logo",
+    "website": "https://clineco.io/?utm_medium=partner+logo&utm_source=scope",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/sponsor-exhibit/sponsor/23/clineco-logo.jpg?sfvrsn=21699bd7_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0024",
+    "name": "Clinical Research Pro",
+    "website": "https://acrpm.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/companylogos/crp.png?sfvrsn=3fd78008_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0025",
+    "name": "CureSMA",
+    "website": "https://www.curesma.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/curesma.png?sfvrsn=d1401f72_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0026",
+    "name": "DiMe",
+    "website": "https://datacc.dimesociety.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/dime.png?sfvrsn=4cf62bcb_4",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0027",
+    "name": "DTRA - The Decentralized Trials & Research Alliance",
+    "website": "https://www.dtra.org/",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/agenda/23/dtra_logo.jpg?sfvrsn=3c4669f1_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0028",
+    "name": "Kits4Life",
+    "website": "https://www.ispephub.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/ispep-logo.jpg?sfvrsn=b05d3d91_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0029",
+    "name": "MSA-MedSurplusTask-Foce",
+    "website": "https://www.medsurplusalliance.org",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/h-m/msa-medsurplustask-foce.jpg?sfvrsn=31d70ee5_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0030",
+    "name": "The Leukemia and Lymphoma Society",
+    "website": "http://www.lls.org/patientsupport",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/h-m/lls.png?sfvrsn=26e3f0b4_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0031",
+    "name": "SCRS",
+    "website": "https://myscrs.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/n-s/scrs.jpg?sfvrsn=2440d50d_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0032",
+    "name": "PA logo",
+    "website": "https://www.pistoiaalliance.org/",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/sponsor-exhibit/sponsor/pa-logo.png?sfvrsn=7c6d15b4_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0033",
+    "name": "SGM Alliance Logo",
+    "website": "https://sgmalliance.org/",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/partnering/agenda/sgm-alliance-logo.png?sfvrsn=c62a8cb7_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0034",
+    "name": "sch logo",
+    "website": "https://shcoalition.org/",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/sponsor-exhibit/sponsor/shc-logo.png?sfvrsn=59aeff4e_1",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0035",
+    "name": "TransCelerate BioPharma",
+    "website": "https://www.transceleratebiopharmainc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/agenda/23/tc-logo_side-arrow.png?sfvrsn=8e072d1a_2",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0036",
+    "name": "YouTube",
+    "website": "https://www.youtube.com/@SCOPE-365",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/social/youtube-gray.png?sfvrsn=6bad7b8f_4",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0037",
+    "name": "Twitter",
+    "website": "https://x.com/SCOPE_365",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/social/twitter-gray.png?sfvrsn=bac909e7_7",
+    "category": "Official Publication"
+  },
+  {
+    "id": "mp-0038",
+    "name": "CLINECO Commons Connect",
+    "website": "https://clineco.io/meetups",
+    "logoUrl": "https://www.scopesummit.com/images/librariesprovider15/home/25/clineco-commons-rc-asset.png?sfvrsn=81be1d46_2",
+    "category": "Official Publication"
+  }
+]

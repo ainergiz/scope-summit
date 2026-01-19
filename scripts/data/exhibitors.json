@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "ex-0001",
+    "company": "SCOPE 365",
+    "booth": "1",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0002",
+    "company": "Health-eTile Technologies Inc.",
+    "booth": "S1",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0003",
+    "company": "Integrity Clinical Network",
+    "booth": "S2",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0004",
+    "company": "Presentient Technologies",
+    "booth": "S3",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0005",
+    "company": "Clinilink Health",
+    "booth": "S4",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0006",
+    "company": "Srotas Health",
+    "booth": "S5",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0007",
+    "company": "Dala ehf",
+    "booth": "S6",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0008",
+    "company": "OmniScience",
+    "booth": "S7",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0009",
+    "company": "Mendelia",
+    "booth": "S8",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0010",
+    "company": "Clinical AI",
+    "booth": "S9",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0011",
+    "company": "Patchwork Collective",
+    "booth": "110",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0012",
+    "company": "SAFIRA",
+    "booth": "115",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0013",
+    "company": "Conversis",
+    "booth": "117",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0014",
+    "company": "Paradigm Health Inc",
+    "booth": "118",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.paradigm.inc/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/paradigm-logo.jpg?sfvrsn=408c22f8_1",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0015",
+    "company": "Yseop Inc",
+    "booth": "121",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0016",
+    "company": "ModMed",
+    "booth": "123",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0017",
+    "company": "Keiji AI",
+    "booth": "125",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0018",
+    "company": "Revvity Signals",
+    "booth": "126",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0020",
+    "company": "Clinical Leader",
+    "booth": "128",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0021",
+    "company": "Barnett International",
+    "booth": "129",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0022",
+    "company": "Diagnexia Analytix",
+    "booth": "133",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0024",
+    "company": "Yunu",
+    "booth": "201",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0025",
+    "company": "QPS, LLC",
+    "booth": "207",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0026",
+    "company": "Mural Health",
+    "booth": "209",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0027",
+    "company": "PSI CRO",
+    "booth": "211",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0028",
+    "company": "Credible Planning",
+    "booth": "214",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0029",
+    "company": "LocaliQ",
+    "booth": "215",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0030",
+    "company": "Samaras",
+    "booth": "216",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0031",
+    "company": "Mass General Brigham",
+    "booth": "217",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0032",
+    "company": "Therapeutics Inc.",
+    "booth": "220",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0033",
+    "company": "Taimei Technology",
+    "booth": "221",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0034",
+    "company": "Stefanini Group",
+    "booth": "222",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0035",
+    "company": "Taikun Pharma",
+    "booth": "224",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0036",
+    "company": "TrialX",
+    "booth": "225",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0037",
+    "company": "IMO Health",
+    "booth": "226",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0038",
+    "company": "Ametris (formerly ActiGraph)",
+    "booth": "227",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0039",
+    "company": "Egnyte Inc",
+    "booth": "228",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0040",
+    "company": "Clinical Ink",
+    "booth": "229",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0041",
+    "company": "PharMarketing",
+    "booth": "232",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0042",
+    "company": "Natera Inc",
+    "booth": "233",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0046",
+    "company": "Elixia Health",
+    "booth": "300",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0047",
+    "company": "Science 37",
+    "booth": "301",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.science37.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/science_37.jpg?sfvrsn=b395e793_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0048",
+    "company": "Curebase",
+    "booth": "306",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0049",
+    "company": "eClinical Solutions",
+    "booth": "307",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0050",
+    "company": "Cloudbyz Inc",
+    "booth": "309",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0051",
+    "company": "Actalent",
+    "booth": "310",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0052",
+    "company": "MLM Medical Labs",
+    "booth": "311",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0053",
+    "company": "Komodo Health",
+    "booth": "314",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0054",
+    "company": "ConcertAI",
+    "booth": "315",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0055",
+    "company": "IgniteData",
+    "booth": "318",
+    "description": "",
+    "category": "Signature",
+    "website": "https://ignitedata.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/ignitedata.jpg?sfvrsn=7385fb8c_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0056",
+    "company": "Phastar Ltd",
+    "booth": "320",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0057",
+    "company": "LexisNexis Risk Solutions",
+    "booth": "321",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0058",
+    "company": "Smartling",
+    "booth": "324",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0059",
+    "company": "Mushroom Solutions",
+    "booth": "325",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0060",
+    "company": "Kivo Inc",
+    "booth": "326",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0061",
+    "company": "Johnson County Clin Trials",
+    "booth": "327",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0062",
+    "company": "ClinLab Solutions Group",
+    "booth": "328",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0063",
+    "company": "Ephicacy Consulting Grp Inc",
+    "booth": "329",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0064",
+    "company": "ZenQMS",
+    "booth": "332",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0065",
+    "company": "ERGOMED Clinical Research",
+    "booth": "334",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0066",
+    "company": "Flourish Research",
+    "booth": "336",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0067",
+    "company": "TruTechnologies",
+    "booth": "400",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0068",
+    "company": "ZS Associates",
+    "booth": "401",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0069",
+    "company": "Univo IRB",
+    "booth": "406",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0070",
+    "company": "Premier Research",
+    "booth": "407",
+    "description": "",
+    "category": "Signature",
+    "website": "https://premier-research.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/premierresearch.jpg?sfvrsn=854fcca8_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0071",
+    "company": "Alliance Clinical Network",
+    "booth": "410",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0072",
+    "company": "WEP Clinical",
+    "booth": "411",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.wepclinical.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/with_every_patient.jpg?sfvrsn=7920add3_1",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0073",
+    "company": "Veridix",
+    "booth": "412",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0074",
+    "company": "Saama",
+    "booth": "413",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.saama.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/saama_new.jpg?sfvrsn=741aa301_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0075",
+    "company": "Tekton Research",
+    "booth": "420",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0076",
+    "company": "Premier Applied Sciences",
+    "booth": "424",
+    "description": "",
+    "category": "Signature",
+    "website": "https://premier-research.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/premierresearch.jpg?sfvrsn=854fcca8_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0077",
+    "company": "K3 Innovations",
+    "booth": "426",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0078",
+    "company": "Javara Inc",
+    "booth": "427",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0079",
+    "company": "Delfa",
+    "booth": "428",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.delfa.ai/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/delfa.jpg?sfvrsn=5fc16b68_1",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0080",
+    "company": "Just in Time GCP",
+    "booth": "433",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0081",
+    "company": "Genomenon",
+    "booth": "435",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0082",
+    "company": "ACM Global Labs",
+    "booth": "437",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0083",
+    "company": "Evernorth Health Services",
+    "booth": "500",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0084",
+    "company": "Careaccess",
+    "booth": "501",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0085",
+    "company": "Vivalink",
+    "booth": "506",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0086",
+    "company": "Ledger Run, Inc",
+    "booth": "507",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0087",
+    "company": "M3 Wake Research",
+    "booth": "510",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0088",
+    "company": "VPG Health",
+    "booth": "511",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0089",
+    "company": "Phesi",
+    "booth": "514",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0090",
+    "company": "Intrinseque Health",
+    "booth": "515",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0091",
+    "company": "IDDI Inc",
+    "booth": "526",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0092",
+    "company": "Datavant",
+    "booth": "527",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0093",
+    "company": "Auxilius",
+    "booth": "532",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0094",
+    "company": "Bioforum the Data Masters",
+    "booth": "533",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0095",
+    "company": "ZigZag QA",
+    "booth": "534",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0096",
+    "company": "Weave Bio",
+    "booth": "535",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0097",
+    "company": "Quotient Sciences",
+    "booth": "536",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0098",
+    "company": "Real Patients™",
+    "booth": "537",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0099",
+    "company": "Parexel",
+    "booth": "601",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0100",
+    "company": "RWS Grp Ltd",
+    "booth": "606",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0101",
+    "company": "YPrime",
+    "booth": "607",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0102",
+    "company": "Barrington James",
+    "booth": "610",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.barringtonjames.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/barrington_james.png?sfvrsn=fce4d315_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0103",
+    "company": "GlobalData Plc",
+    "booth": "611",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0104",
+    "company": "Everyday Health Group",
+    "booth": "612",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0105",
+    "company": "Elite Clinical Network",
+    "booth": "613",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0106",
+    "company": "Purplelab",
+    "booth": "614",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0107",
+    "company": "Cyntegrity Germany GmbH",
+    "booth": "615",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0108",
+    "company": "Worldwide Clinical Trials",
+    "booth": "621",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0109",
+    "company": "Medrio, Inc.",
+    "booth": "625",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0110",
+    "company": "1nHealth",
+    "booth": "626",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0111",
+    "company": "Hibbert Grp",
+    "booth": "627",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0112",
+    "company": "Masimo",
+    "booth": "629",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0113",
+    "company": "Summit Clinical Research LLC",
+    "booth": "632",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0114",
+    "company": "ARENSIA Exploratory Medicine GmbH",
+    "booth": "633",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0115",
+    "company": "MEDSIR",
+    "booth": "634",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0116",
+    "company": "Vistatec Life Sciences",
+    "booth": "635",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0117",
+    "company": "Eurofins Central Laboratory",
+    "booth": "636",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.eurofins.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/eurofins_2021.jpg?sfvrsn=20c78d7d_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0118",
+    "company": "Shanghai Jsure Health Ltd",
+    "booth": "637",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0119",
+    "company": "Advarra",
+    "booth": "701",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.advarra.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/advarra_no_tag.jpg?sfvrsn=2bf263a4_5",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0120",
+    "company": "Trialbee",
+    "booth": "706",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0121",
+    "company": "Simulations Plus",
+    "booth": "707",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0122",
+    "company": "TransPerfect",
+    "booth": "712",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0123",
+    "company": "QuartzBio",
+    "booth": "720",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0124",
+    "company": "Slope",
+    "booth": "721",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.slopeclinical.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/slope_stacked.jpg?sfvrsn=334b8d7e_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0125",
+    "company": "Korio",
+    "booth": "724",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0126",
+    "company": "SunshineMD",
+    "booth": "725",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0127",
+    "company": "Bitfount Ltd",
+    "booth": "726",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0128",
+    "company": "Ancillare LP",
+    "booth": "727",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0129",
+    "company": "Inovalon",
+    "booth": "728",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0130",
+    "company": "Tigermed Consulting Co Ltd",
+    "booth": "729",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0131",
+    "company": "QuantifiCare Inc",
+    "booth": "732",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0132",
+    "company": "Jumo Health",
+    "booth": "733",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0133",
+    "company": "Muv Inc",
+    "booth": "734",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0134",
+    "company": "Sterling IRB",
+    "booth": "735",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0135",
+    "company": "Anervea.Ai",
+    "booth": "736",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0136",
+    "company": "ProPharma",
+    "booth": "737",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0137",
+    "company": "Medidata, a Dassault Systèmes Company",
+    "booth": "801",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.medidata.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/medidata_new.jpg?sfvrsn=cf17339d_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0138",
+    "company": "Medable",
+    "booth": "806",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.medable.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/medable-logo.jpg?sfvrsn=245c20e_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0139",
+    "company": "LabConnect LLC",
+    "booth": "807",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0140",
+    "company": "Perceptive",
+    "booth": "813",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0141",
+    "company": "Innovative Trials Ltd",
+    "booth": "820",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0142",
+    "company": "TriNetX, LLC",
+    "booth": "821",
+    "description": "",
+    "category": "Signature",
+    "website": "https://trinetx.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/trinetx.jpg?sfvrsn=29fbea7_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0143",
+    "company": "Crucial Data Solutions",
+    "booth": "824",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0144",
+    "company": "Portamedic",
+    "booth": "825",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0145",
+    "company": "Teckro Limited",
+    "booth": "826",
+    "description": "",
+    "category": "Signature",
+    "website": "https://teckro.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/teckro.jpg?sfvrsn=a69d0a15_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0146",
+    "company": "KAYENTIS",
+    "booth": "827",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0147",
+    "company": "Klein Hersh",
+    "booth": "828",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0148",
+    "company": "RealTime eClinical Solutions",
+    "booth": "829",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0149",
+    "company": "The Patient Recruiting Agency",
+    "booth": "832",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0150",
+    "company": "Premier Regulatory Consulting",
+    "booth": "833",
+    "description": "",
+    "category": "Signature",
+    "website": "https://premier-research.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/premierresearch.jpg?sfvrsn=854fcca8_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0151",
+    "company": "Versiti Clinical Trial Services",
+    "booth": "834",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0152",
+    "company": "Entitech Solutions, a Tandym Company",
+    "booth": "835",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0153",
+    "company": "Tranquil Clinical & Research Consulting Svcs",
+    "booth": "836",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0154",
+    "company": "MedPoint Digital Inc",
+    "booth": "837",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0155",
+    "company": "WCG",
+    "booth": "901",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0156",
+    "company": "IQVIA",
+    "booth": "906",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0157",
+    "company": "Woodley Trial Solutions",
+    "booth": "907",
+    "description": "",
+    "category": "Corporate",
+    "website": "https://woodleytrialsolutions.com/solutions",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/woodley_trial_solutions.jpg?sfvrsn=5c74ad4a_2",
+    "sponsorTier": "Corporate"
+  },
+  {
+    "id": "ex-0158",
+    "company": "Praxis Communications",
+    "booth": "910",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0159",
+    "company": "Everest Clinical Research",
+    "booth": "911",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0160",
+    "company": "PicnicHealth",
+    "booth": "912",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0161",
+    "company": "Carebox Healthcare Solutions Inc",
+    "booth": "913",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0162",
+    "company": "United BioSource Corporation",
+    "booth": "914",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0163",
+    "company": "OpenClinica LLC",
+    "booth": "915",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0164",
+    "company": "Clario",
+    "booth": "916",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0165",
+    "company": "MaxisIT AI",
+    "booth": "920",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0166",
+    "company": "AMR Clinical",
+    "booth": "921",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0167",
+    "company": "Vitalograph",
+    "booth": "924",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0168",
+    "company": "Havas Faze",
+    "booth": "925",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0169",
+    "company": "Connect Life Sciences",
+    "booth": "926",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0170",
+    "company": "Yourway",
+    "booth": "927",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0171",
+    "company": "Nurocor",
+    "booth": "928",
+    "description": "",
+    "category": "Signature",
+    "website": "https://nurocor.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/nurocor_dcd.jpg?sfvrsn=5df3f605_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0172",
+    "company": "Sabai",
+    "booth": "929",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0173",
+    "company": "Clinilabs LLC",
+    "booth": "932",
+    "description": "",
+    "category": "Signature",
+    "website": "https://clinilabs.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinilabs.jpg?sfvrsn=d9029cf2_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0174",
+    "company": "Purity Health",
+    "booth": "934",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0175",
+    "company": "Biobridges",
+    "booth": "936",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0176",
+    "company": "Clario",
+    "booth": "MM1",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0179",
+    "company": "Medidata a Dassault Systemes Co",
+    "booth": "MR1",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.medidata.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/medidata_new.jpg?sfvrsn=cf17339d_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0180",
+    "company": "UpTrials",
+    "booth": "S10",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0181",
+    "company": "KPS Life",
+    "booth": "1001",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0182",
+    "company": "Suvoda",
+    "booth": "1006",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0183",
+    "company": "Fortrea",
+    "booth": "1007",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0184",
+    "company": "Imperial Clinical Research Svcs",
+    "booth": "1011",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0185",
+    "company": "Cognizant Technology Solutions Corp.",
+    "booth": "1012",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0186",
+    "company": "Endpoint Clinical Inc",
+    "booth": "1013",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0187",
+    "company": "uMotif",
+    "booth": "1014",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0188",
+    "company": "Spectrum Science",
+    "booth": "1015",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0189",
+    "company": "EDETEK Inc",
+    "booth": "1020",
+    "description": "",
+    "category": "Signature",
+    "website": "https://edetek.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/edetek_lifesciences.jpg?sfvrsn=571a5016_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0190",
+    "company": "EmVenio",
+    "booth": "1021",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0191",
+    "company": "Langland",
+    "booth": "1024",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.publicislangland.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/langland_new.jpg?sfvrsn=e36b7baa_10",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0192",
+    "company": "Inspire",
+    "booth": "1025",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.inspire.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/inspire.jpg?sfvrsn=e5547f70_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0193",
+    "company": "Atreo.io",
+    "booth": "1026",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0194",
+    "company": "Interspond LLC",
+    "booth": "1027",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0195",
+    "company": "Datacubed Health",
+    "booth": "1028",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0196",
+    "company": "Society for Clinical Research Sites",
+    "booth": "1029",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0197",
+    "company": "VIDA Diagnostics Inc",
+    "booth": "1033",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0198",
+    "company": "Hawthorne Health",
+    "booth": "1035",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0199",
+    "company": "Veristat",
+    "booth": "1037",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0200",
+    "company": "Thermo Fisher Scientific",
+    "booth": "1101",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0201",
+    "company": "Veeva Systems, Inc.",
+    "booth": "1106",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.veeva.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/veeva.jpg?sfvrsn=65ef8cd2_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0202",
+    "company": "CluePoints Inc",
+    "booth": "1107",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0203",
+    "company": "Anju Software",
+    "booth": "1110",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0204",
+    "company": "Faro",
+    "booth": "1111",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0205",
+    "company": "Patiro",
+    "booth": "1112",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0206",
+    "company": "Yonalink",
+    "booth": "1113",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0207",
+    "company": "TRI - The RBQM Experts",
+    "booth": "1114",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0208",
+    "company": "Lightship",
+    "booth": "1115",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.lightship.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/lightship.jpg?sfvrsn=b18e42e6_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0209",
+    "company": "H1",
+    "booth": "1120",
+    "description": "",
+    "category": "Signature",
+    "website": "https://h1.co/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/h1_new.jpg?sfvrsn=52e4c888_3",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0210",
+    "company": "Exostar",
+    "booth": "1124",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0211",
+    "company": "Celerion",
+    "booth": "1126",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0212",
+    "company": "SAS Institute Inc",
+    "booth": "1127",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.sas.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/sas_new.jpg?sfvrsn=593ec189_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0213",
+    "company": "MERIT",
+    "booth": "1128",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0214",
+    "company": "Tasso Inc",
+    "booth": "1132",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0215",
+    "company": "Allucent",
+    "booth": "1133",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0216",
+    "company": "Astrix",
+    "booth": "1134",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.astrixinc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/astrix_no-tagline.jpg?sfvrsn=8508c171_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0217",
+    "company": "Redbock",
+    "booth": "1135",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0219",
+    "company": "SGS Pharma Clinical Research",
+    "booth": "1137",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.sgs.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/sgs.jpg?sfvrsn=e48dcae_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0220",
+    "company": "Biorce",
+    "booth": "1201",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0221",
+    "company": "Citeline",
+    "booth": "1206",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0222",
+    "company": "Syneos Health",
+    "booth": "1207",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0223",
+    "company": "Advanced Clinical",
+    "booth": "1210",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0224",
+    "company": "InnovoCommerce LLC",
+    "booth": "1211",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.innovocommerce.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/innovocommerce.jpg?sfvrsn=470c3f18_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0225",
+    "company": "Clinical Maestro",
+    "booth": "1213",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0226",
+    "company": "Clinical Trial Media Inc",
+    "booth": "1214",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0227",
+    "company": "Optum Life Sciences",
+    "booth": "1215",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0228",
+    "company": "Florence Healthcare",
+    "booth": "1226",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0229",
+    "company": "Milliman IntelliScript",
+    "booth": "1227",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0230",
+    "company": "Joulé",
+    "booth": "1232",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0231",
+    "company": "SimpleTrials CTMS/eTMF",
+    "booth": "1233",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.clinicaltrialmedia.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/ctm.jpg?sfvrsn=1618c47b_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0232",
+    "company": "Veranex",
+    "booth": "1234",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0233",
+    "company": "Microlife USA",
+    "booth": "1235",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0234",
+    "company": "VivoSense",
+    "booth": "1236",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0236",
+    "company": "PwC",
+    "booth": "1301",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0237",
+    "company": "inato",
+    "booth": "1306",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0238",
+    "company": "TrialStat Solutions Inc",
+    "booth": "1307",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0239",
+    "company": "Scout",
+    "booth": "1310",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0240",
+    "company": "PatientWing",
+    "booth": "1311",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0241",
+    "company": "Banook",
+    "booth": "1313",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0242",
+    "company": "BSI Life Sciences",
+    "booth": "1314",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0243",
+    "company": "Dr Vince Clinical Research",
+    "booth": "1315",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0244",
+    "company": "Zelta by Merative",
+    "booth": "1321",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0245",
+    "company": "Catalyst Flex",
+    "booth": "1325",
+    "description": "",
+    "category": "Signature",
+    "website": "https://catalystcr.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/catalyst_flex.jpg?sfvrsn=f19de549_1",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0246",
+    "company": "AutoCruitment",
+    "booth": "1326",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0247",
+    "company": "SDC Clinical",
+    "booth": "1327",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0248",
+    "company": "SiteBridge Research Inc",
+    "booth": "1332",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0249",
+    "company": "Todata Analytics",
+    "booth": "1333",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0250",
+    "company": "Sonic Clinical Trials",
+    "booth": "1334",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0251",
+    "company": "Precision for Medicine",
+    "booth": "1335",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.precisionformedicine.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/precision_for_medicine_new.jpg?sfvrsn=7f6909e8_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0252",
+    "company": "Clinasyst",
+    "booth": "1336",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0253",
+    "company": "Replior AB",
+    "booth": "1401",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0254",
+    "company": "Medical Research Network Ltd",
+    "booth": "1406",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0255",
+    "company": "Elligo Health Research",
+    "booth": "1407",
+    "description": "",
+    "category": "Signature",
+    "website": "http://www.elligohealthresearch.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/elligo_health.jpg?sfvrsn=4cf6ac74_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0256",
+    "company": "ScienceMedia",
+    "booth": "1410",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.sciencemedia.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/sciencemedia_tagline_new.jpg?sfvrsn=f514695a_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0257",
+    "company": "Serva Health LLC",
+    "booth": "1411",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0258",
+    "company": "Little Journey",
+    "booth": "1412",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0259",
+    "company": "SubjectWell",
+    "booth": "1413",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0260",
+    "company": "Truveta",
+    "booth": "1414",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0261",
+    "company": "myTomorrows",
+    "booth": "1417",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0262",
+    "company": "Viedoc",
+    "booth": "1420",
+    "description": "",
+    "category": "Corporate",
+    "website": "https://www.viedoc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/viedoc.tmb-110image.jpg?Culture=en&sfvrsn=46a45c3b_2",
+    "sponsorTier": "Corporate"
+  },
+  {
+    "id": "ex-0263",
+    "company": "Clariness UK Ltd",
+    "booth": "1421",
+    "description": "",
+    "category": "Signature",
+    "website": "https://clariness.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clariness.jpg?sfvrsn=6bed8eb7_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0264",
+    "company": "OncoLens",
+    "booth": "1422",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0265",
+    "company": "Sharp Clinical",
+    "booth": "1423",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0266",
+    "company": "PhaseV",
+    "booth": "1424",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0267",
+    "company": "ProofPilot Inc",
+    "booth": "1425",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0268",
+    "company": "Eliassen Grp Inc",
+    "booth": "1426",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.eliassen.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/eliassen_group-llc.jpg?sfvrsn=d5b80e4c_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0269",
+    "company": "BEKHealth Corp",
+    "booth": "1428",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0270",
+    "company": "Paradigm Clinical Research",
+    "booth": "1429",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.paradigm.inc/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/paradigm-logo.jpg?sfvrsn=408c22f8_1",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0271",
+    "company": "TrialScreen",
+    "booth": "1432",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0272",
+    "company": "ProductLifeGroup",
+    "booth": "1436",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0273",
+    "company": "Sitero",
+    "booth": "1500",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0274",
+    "company": "Research Grid Ltd",
+    "booth": "1501",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.rgrid.tech",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/research-grid.jpg?sfvrsn=7f5ef8f7_1",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0275",
+    "company": "Oracle Health and Life Sciences",
+    "booth": "1506",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0276",
+    "company": "Spaulding Clinical LLC",
+    "booth": "1507",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.spauldingclinical.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/spauldingclinical.jpg?sfvrsn=8e3514f3_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0277",
+    "company": "Orbis Clinical",
+    "booth": "1508",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.orbisclinical.com",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/n-s/orbis-clinical.jpg?sfvrsn=37205fea_3",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0278",
+    "company": "Whatfix",
+    "booth": "1510",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0279",
+    "company": "mdgroup",
+    "booth": "1511",
+    "description": "",
+    "category": "Signature",
+    "website": "https://mdgroup.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/h-m/mdgroup.jpg?sfvrsn=6362d4af_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0280",
+    "company": "Embleema",
+    "booth": "1514",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0281",
+    "company": "Phlexglobal",
+    "booth": "1515",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0282",
+    "company": "SiteCentric",
+    "booth": "1517",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0283",
+    "company": "Symbio Research",
+    "booth": "1520",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0284",
+    "company": "Princeton Blue, Inc.",
+    "booth": "1522",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0285",
+    "company": "CellCarta",
+    "booth": "1524",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0286",
+    "company": "Image Analysis Group",
+    "booth": "1526",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0287",
+    "company": "Aquila Solutions LLC",
+    "booth": "1527",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0288",
+    "company": "Activinsights Ltd",
+    "booth": "1528",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0289",
+    "company": "Resonant Clinical Solutions",
+    "booth": "1529",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0290",
+    "company": "AdhereTech",
+    "booth": "1533",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0291",
+    "company": "Rovia Clinical Research LLC",
+    "booth": "1537",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0292",
+    "company": "ObjectiveHealth",
+    "booth": "1600",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0293",
+    "company": "CRIO",
+    "booth": "1601",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0294",
+    "company": "Synterex",
+    "booth": "1606",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0295",
+    "company": "Rho",
+    "booth": "1607",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0296",
+    "company": "CISCRP",
+    "booth": "1608",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.ciscrp.org/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/media-partners/a-g/ciscrp.png?sfvrsn=2aae1251_0",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0297",
+    "company": "Empatica",
+    "booth": "1610",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0298",
+    "company": "eClinPro LLC",
+    "booth": "1611",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0299",
+    "company": "Castor",
+    "booth": "1612",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.castoredc.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/castor.jpg?sfvrsn=e86ca67_2",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0300",
+    "company": "Tempus",
+    "booth": "1613",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.tempus.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/t-z/tempus.jpg?sfvrsn=7e79d2f2_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0301",
+    "company": "MedNet",
+    "booth": "1616",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0302",
+    "company": "CenExel",
+    "booth": "1617",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0303",
+    "company": "Quipment",
+    "booth": "1619",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0304",
+    "company": "Stitch",
+    "booth": "1623",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0305",
+    "company": "Clinical Supply Consulting",
+    "booth": "1625",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0306",
+    "company": "Clinical Stream",
+    "booth": "1626",
+    "description": "",
+    "category": "Signature",
+    "website": "https://www.clinicalink.com/",
+    "logoUrl": "https://www.scopesummit.com/images/default-source/sponsor-logos/a-g/clinical_ink_notagline.jpg?sfvrsn=70f0dd25_4",
+    "sponsorTier": "Signature"
+  },
+  {
+    "id": "ex-0307",
+    "company": "Carelon Research",
+    "booth": "1628",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0308",
+    "company": "Davesa Health",
+    "booth": "1629",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0309",
+    "company": "Quest Diagnostics Inc",
+    "booth": "1631",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0310",
+    "company": "Pacific BioPharma Logistics Inc",
+    "booth": "1632",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0311",
+    "company": "SKYDATA-IoT",
+    "booth": "1633",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0313",
+    "company": "CVS Healthspire Life Sciences Research",
+    "booth": "1635",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0314",
+    "company": "Oracle",
+    "booth": "MR2",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0315",
+    "company": "Evernorth Health Services",
+    "booth": "MR3",
+    "description": "",
+    "category": "Exhibitor"
+  },
+  {
+    "id": "ex-0316",
+    "company": "Careaccess",
+    "booth": "MR4",
+    "description": "",
+    "category": "Exhibitor"
+  }
+]
